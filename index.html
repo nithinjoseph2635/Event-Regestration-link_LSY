@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lourdes Shrine Youth (LSY) - Official Event Registration for Summer Slam Season 2 and Grace Gala Season 2. Hearts on Fire, Feet on the Move.">
+    <meta name="keywords" content="LSY, Lourdes Shrine Youth, Summer Slam, Grace Gala, Perambur, Chennai, Youth Events, Church Events">
+    <meta name="author" content="Lourdes Shrine Youth">
+    <title>Lourdes Shrine Youth | Summer Slam &amp; Grace Gala Season 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+    <!-- ==================== INTRO PAGE ==================== -->
+    <div id="intro-page" class="page active">
+        <canvas id="particles-canvas"></canvas>
+        <div class="intro-content">
+            <img src="images/lsy-logo.jpg" alt="Lourdes Shrine Youth Logo" class="lsy-logo-intro" id="lsy-logo-intro">
+            <h1 class="intro-title">LOURDES SHRINE YOUTH PRESENTS</h1>
+            <div class="intro-events">
+                <h2 class="intro-event-name summer-slam-text">SUMMER SLAM SEASON 2</h2>
+                <span class="intro-ampersand">AND</span>
+                <h2 class="intro-event-name grace-gala-text">GRACE GALA SEASON 2</h2>
+            </div>
+            <button id="enter-btn" class="enter-btn" aria-label="Enter the website">
+                <span class="btn-text">ENTER</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== VIDEO OVERLAY ==================== -->
+    <div id="portal-overlay">
+        <video id="intro-video" playsinline preload="auto">
+            <source src="i_told_you_i_need_the_same_chu.mp4" type="video/mp4">
+        </video>
+        <button id="skip-video-btn" class="skip-video-btn" aria-label="Skip video">SKIP ▸</button>
+    </div>
+
+    <!-- ==================== MAIN NAVIGATION ==================== -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo" id="nav-logo-btn">
+                <img src="images/lsy-logo.jpg" alt="LSY Logo" class="nav-logo-img">
+                <span class="nav-logo-text">LSY</span>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#" class="nav-link" data-page="home-page">Home</a>
+                <a href="#" class="nav-link" data-page="about-page">About Us</a>
+                <a href="#" class="nav-link" data-page="members-page">Members &amp; Office Bearers</a>
+                <a href="#" class="nav-link" data-page="location-page">Location</a>
+                <a href="#" class="nav-link" data-page="contact-page">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HOME PAGE (PAGE 2) ==================== -->
+    <div id="home-page" class="page">
+        <div class="home-hero">
+            <div class="home-bg-particles"></div>
+            <div class="home-content">
+                <img src="images/lsy-logo.jpg" alt="LSY Logo" class="home-logo fade-in">
+                <h1 class="home-title fade-in">Choose Your Event</h1>
+                <p class="home-subtitle fade-in">Select an event to view details and register</p>
+                <div class="event-cards-container">
+                    <div class="event-card-home summer-slam-card fade-in" id="ss-card" role="button" tabindex="0" aria-label="View Summer Slam Season 2 events">
+                        <div class="card-glow ss-glow"></div>
+                        <img src="images/summer-slam-logo.jpg" alt="Summer Slam Season 2 Logo" class="event-logo-home">
+                        <h3 class="card-title-home ss-title-home">SUMMER SLAM</h3>
+                        <p class="card-subtitle-home">SEASON 2</p>
+                        <p class="card-date">📅 5th July 2026</p>
+                        <p class="card-event-count">13 Events</p>
+                        <span class="card-cta">View Events →</span>
+                    </div>
+                    <div class="event-card-home grace-gala-card fade-in" id="gg-card" role="button" tabindex="0" aria-label="View Grace Gala Season 2 events">
+                        <div class="card-glow gg-glow"></div>
+                        <img src="images/grace-gala-logo.jpg" alt="Grace Gala Season 2 Logo" class="event-logo-home">
+                        <h3 class="card-title-home gg-title-home">GRACE GALA</h3>
+                        <p class="card-subtitle-home">SEASON 2</p>
+                        <p class="card-date">📅 12th July 2026</p>
+                        <p class="card-event-count">10 Events</p>
+                        <span class="card-cta">View Events →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SUMMER SLAM PAGE ==================== -->
+    <div id="summer-slam-page" class="page">
+        <div class="page-header ss-header">
+            <button class="back-btn" data-page="home-page" aria-label="Go back to home">
+                <span class="back-arrow">←</span> Back
+            </button>
+            <img src="images/summer-slam-logo.jpg" alt="Summer Slam Logo" class="page-logo fade-in">
+            <h1 class="ss-title fade-in">SUMMER SLAM SEASON 2</h1>
+            <p class="ss-tagline fade-in">Soar Like Eagles, Play for the King</p>
+        </div>
+
+        <div class="event-list ss-event-list">
+
+            <!-- 1. 100 mts -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-100m">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🏃</span>
+                        <h3>100 Metres</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹150</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>100 METRES RUNNING RACE – RULES</h4>
+                        <ul>
+                            <li>The race shall be run on a straight track with clearly marked lanes.</li>
+                            <li>Each runner must start and finish within their assigned lane.</li>
+                            <li>A crouch start is compulsory, using starting blocks if provided.</li>
+                            <li>The race begins with the commands "On your marks", "Set", and a gun/whistle.</li>
+                            <li>Any false start may lead to disqualification as per meet rules.</li>
+                            <li>Athletes must run the entire distance without obstructing other runners.</li>
+                            <li>The winner is the athlete whose torso crosses the finish line first.</li>
+                            <li>Spiked shoes are allowed only if permitted by the organizers.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 2. 200 mts -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-200m">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🏃‍♂️</span>
+                        <h3>200 Metres</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹150</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>200 METRES RUNNING RACE – RULES</h4>
+                        <ul>
+                            <li>The race shall be run on a curved track and straight finish.</li>
+                            <li>Each runner must remain in their own lane throughout the race.</li>
+                            <li>A crouch start is mandatory; starting blocks may be used.</li>
+                            <li>Standard starting commands shall be followed.</li>
+                            <li>Athletes must not step on or cross lane lines at any time.</li>
+                            <li>Interfering with another runner may result in disqualification.</li>
+                            <li>The athlete whose torso reaches the finish line first is declared the winner.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 3. 400 mts -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-400m">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🏅</span>
+                        <h3>400 Metres</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹150</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>400 METRES RUNNING RACE – RULES</h4>
+                        <ul>
+                            <li>The race is run over one full lap of the track.</li>
+                            <li>Runners must stay in their assigned lanes for the entire race.</li>
+                            <li>A crouch start with starting blocks is used.</li>
+                            <li>Athletes must follow all official starting commands.</li>
+                            <li>Lane violations or obstruction of competitors are not allowed.</li>
+                            <li>Unsportsmanlike conduct leads to disqualification.</li>
+                            <li>The winner is determined by the torso crossing the finish line first.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 4. Relay Race -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-relay">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🤝</span>
+                        <h3>Relay Race</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹400</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>RELAY RACE – RULES</h4>
+                        <ol>
+                            <li>A relay team consists of 4 runners.</li>
+                            <li>Each runner must carry and pass a baton to the next runner.</li>
+                            <li>The baton must be passed within the exchange zone only.</li>
+                            <li>Dropping the baton is allowed, but it must be picked up by the runner who dropped it.</li>
+                            <li>Runners must stay in their assigned lanes while running their leg.</li>
+                            <li>Obstructing another team during the exchange leads to disqualification.</li>
+                            <li>The race is won by the team whose final runner crosses the finish line first with the baton.</li>
+                            <li>Running without the baton or improper exchange results in disqualification.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 5. Shot Put -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-shotput">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🏋️</span>
+                        <h3>Shot Put</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹150</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>SHOT PUT – RULES</h4>
+                        <ol>
+                            <li>The shot must be put (pushed) from the shoulder with one hand only.</li>
+                            <li>The shot must touch or be close to the neck or chin before release.</li>
+                            <li>Throwing the shot like a ball is not allowed.</li>
+                            <li>The athlete must stay inside the circle during the attempt.</li>
+                            <li>The shot must land within the marked sector.</li>
+                            <li>The athlete must exit the circle from the rear half after the shot lands.</li>
+                            <li>A foul attempt is not measured.</li>
+                            <li>The longest valid throw counts.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 6. Long Jump -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-longjump">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🦘</span>
+                        <h3>Long Jump</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹150</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>LONG JUMP – RULES</h4>
+                        <ol>
+                            <li>The take-off must be made with one foot only.</li>
+                            <li>The athlete must jump before the take-off line; crossing it is a foul jump.</li>
+                            <li>Each athlete is given a fixed number of attempts as decided by the organizers.</li>
+                            <li>Measurement is taken from the nearest mark made in the sand by any part of the body.</li>
+                            <li>The jump must land inside the sand pit.</li>
+                            <li>The athlete must leave the pit from the front; walking back is not allowed.</li>
+                            <li>The longest valid jump is considered for results.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 7. Javelin Throw -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-javelin">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎯</span>
+                        <h3>Javelin Throw</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹150</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>JAVELIN THROW – RULES</h4>
+                        <ol>
+                            <li>The javelin must be gripped at the cord and thrown over the shoulder or upper arm.</li>
+                            <li>Throwing underarm or sideways is not allowed.</li>
+                            <li>The athlete must not cross the throwing arc/line during the attempt.</li>
+                            <li>The javelin must land tip-first to be considered a valid throw.</li>
+                            <li>The throw must land within the marked sector.</li>
+                            <li>The athlete must exit the runway behind the throwing line.</li>
+                            <li>The best valid throw is taken for final results.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 8. Football -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-football">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">⚽</span>
+                        <h3>Football</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹500</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>Football (Boys) – Rules &amp; Regulations</h4>
+                        <ol>
+                            <li>Each parish is permitted to register a maximum of two teams only.</li>
+                            <li>Each team shall comprise seven players, consisting of seven main players and two substitutes.</li>
+                            <li>The match duration will be determined based on the total number of teams participating.</li>
+                            <li>All participating teams must report to the venue at least 10 minutes prior to the scheduled match time.</li>
+                            <li>The decision of the referee shall be final and binding in all matters related to the match.</li>
+                            <li>In the event of a tie, the match shall be decided by a penalty shoot-out.</li>
+                            <li>Any violation of the rules will result in the immediate disqualification of the team.</li>
+                            <li>Football matches will be scheduled according to the allocated slots only before the match begins.</li>
+                            <li>Match duration – 10 mins + 2 mins (break) + 10 mins.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 9. Carrom -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-carrom">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎱</span>
+                        <h3>Carrom</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹250 (Singles) / ₹350 (Doubles)</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>Carrom – Rules &amp; Regulations</h4>
+                        <ul>
+                            <li>All players are required to bring their own striker for the match.</li>
+                            <li>Matches shall be conducted in a knockout format.</li>
+                            <li>The thumbing technique is permitted only in singles matches.</li>
+                            <li>The decision of the referee shall be final and binding in all matters related to the game.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 10. Chess -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-chess">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">♟️</span>
+                        <h3>Chess</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹300</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>Chess – Rules &amp; Regulations</h4>
+                        <ul>
+                            <li>Matches shall be played according to standard chess rules.</li>
+                            <li>Players must report on time; late arrival may result in forfeiture.</li>
+                            <li>Touching a piece means it must be moved, if a legal move is possible.</li>
+                            <li>Use of mobile phones or electronic devices during the match is strictly prohibited.</li>
+                            <li>Players must maintain silence and fair play throughout the game.</li>
+                            <li>The referee's/arbiter's decision shall be final.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 11. Throwball -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-throwball">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🏐</span>
+                        <h3>Throwball</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹500</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>Throwball (Girls) – Rules &amp; Regulations</h4>
+                        <ul>
+                            <li>Each parish is eligible to register one (1) team only, comprising nine (9) players, with seven (7) players on the court and two (2) substitutes.</li>
+                            <li>Matches shall be played on a best-of-three set basis, with each set played up to 15 points, requiring a minimum lead of two points to win.</li>
+                            <li>A maximum of three (3) substitutions is permitted in each set. Teams must inform the referee prior to making any substitution.</li>
+                            <li>Participating teams are required to report at the venue at least 15 minutes before the scheduled match time.</li>
+                            <li>All match-related decisions taken by the referee are final and non-negotiable.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 12. Cricket (Box) -->
+            <div class="event-dropdown ss-dropdown fade-in" id="event-cricket">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🏏</span>
+                        <h3>Cricket (Box)</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹500</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>Cricket – Rules &amp; Regulations</h4>
+                        <ul>
+                            <li>Each parish is permitted to register a maximum of one (1) team.</li>
+                            <li>Every team shall consist of eight (8) players.</li>
+                            <li>All teams must be present on the ground within two (2) minutes of the team name being announced.</li>
+                            <li>Matches will be played in a 4-overs-per-side format.</li>
+                            <li>A bowler is not permitted to bowl consecutive overs.</li>
+                            <li>Chucking is strictly prohibited; any violation will result in appropriate action.</li>
+                            <li>In the event of a tie, the match shall be decided by a Super Over.</li>
+                            <li>Disputing or arguing with the umpire is not allowed and may lead to disqualification.</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi31Qkj2DiPH0zU7sG1vjv3I50Q5E_8_DZjSh_e54Tx0_xhQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-ss">Register Now</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Summer Slam Contact Section -->
+        <div class="contact-section ss-contact fade-in">
+            <h2 class="contact-section-title">For More Details</h2>
+            <div class="contact-cards-inline">
+                <div class="contact-card-mini ss-contact-card">
+                    <p class="contact-role">Sports Secretary</p>
+                    <p class="contact-name">Godwin Brisson</p>
+                    <a href="tel:+919962896143" class="contact-phone">+91 99628 96143</a>
+                </div>
+                <div class="contact-card-mini ss-contact-card">
+                    <p class="contact-role">President</p>
+                    <p class="contact-name">Kevin Dashwood</p>
+                    <a href="tel:+919790804671" class="contact-phone">+91 97908 04671</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== GRACE GALA PAGE ==================== -->
+    <div id="grace-gala-page" class="page">
+        <div class="page-header gg-header">
+            <button class="back-btn" data-page="home-page" aria-label="Go back to home">
+                <span class="back-arrow">←</span> Back
+            </button>
+            <img src="images/grace-gala-logo.jpg" alt="Grace Gala Logo" class="page-logo fade-in">
+            <h1 class="gg-title fade-in">GRACE GALA SEASON 2</h1>
+            <p class="gg-tagline fade-in">Echoes of Heritage, Sounds of Tomorrow</p>
+        </div>
+
+        <div class="event-list gg-event-list">
+
+            <!-- ON-STAGE EVENTS -->
+            <h2 class="event-category-title fade-in">
+                <span class="category-icon">🎭</span>
+                ON-STAGE EVENTS
+            </h2>
+
+            <!-- 1. Group Dance -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-group-dance">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">💃</span>
+                        <h3>Group Dance</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹500</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>GROUP DANCE – RULES</h4>
+                        <ol>
+                            <li>Each team must have 4–10 members.</li>
+                            <li>Time limit: 3–5 minutes.</li>
+                            <li>Only spiritual songs are allowed.</li>
+                            <li>Props are allowed but must be safe and easy to handle.</li>
+                            <li>Teams must report 30 minutes before their turn.</li>
+                            <li>Judging based on coordination, creativity, expressions, and costume.</li>
+                            <li>Songs for the dance must be submitted in hand by hard copy (pendrive).</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 2. Group Singing -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-group-singing">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎶</span>
+                        <h3>Group Singing</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹500</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>GROUP SINGING – RULES</h4>
+                        <ol type="a">
+                            <li>Each group should have 6-12 members (including musicians).</li>
+                            <li>Time limit: 3–4 minutes.</li>
+                            <li>Only spiritual songs are allowed.</li>
+                            <li>Live singing only (no lip-sync).</li>
+                            <li>No using karaoke or any musical track.</li>
+                            <li>Judging based on harmony, voice quality, and presentation.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 3. Solo Singing -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-solo-singing">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎤</span>
+                        <h3>Solo Singing</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹200</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>SOLO SINGING – RULES</h4>
+                        <ol>
+                            <li>Individual participation only.</li>
+                            <li>Time limit: 2–3 minutes.</li>
+                            <li>Only spiritual songs are allowed.</li>
+                            <li>Karaoke is allowed.</li>
+                            <li>Judging based on pitch, voice, expression, and confidence.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 4. Solo Adapt Tune -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-solo-adapt-tune">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎵</span>
+                        <h3>Solo Adapt Tune</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹200</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>SOLO ADAPT TUNE – RULES</h4>
+                        <ol>
+                            <li>Only individual participation is allowed.</li>
+                            <li>Song will be played on the spot.</li>
+                            <li>Participants must listen, adapt, and perform dance movements accordingly.</li>
+                            <li>Participants must maintain appropriate and respectful movements.</li>
+                            <li>Vulgar steps will lead to disqualification.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- OFF-STAGE EVENTS -->
+            <h2 class="event-category-title fade-in">
+                <span class="category-icon">🎪</span>
+                OFF-STAGE EVENTS
+            </h2>
+
+            <!-- 5. Channel Surfing -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-channel-surfing">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">📺</span>
+                        <h3>Channel Surfing</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹300</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>CHANNEL SURFING – RULES</h4>
+                        <ol>
+                            <li>Each team must have 4 participants.</li>
+                            <li>Topics will be given on the spot.</li>
+                            <li>Participants must switch roles quickly (like changing TV channels).</li>
+                            <li>No vulgar or inappropriate content is allowed. Violation will lead to disqualification.</li>
+                            <li>Judging will be based on creativity, coordination, and spontaneity.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 6. Treasure Hunt -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-treasure-hunt">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🗺️</span>
+                        <h3>Treasure Hunt</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹500</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>TREASURE HUNT – RULES</h4>
+                        <ol>
+                            <li>A team consist of 4 members.</li>
+                            <li>Use of any form of external help, internet assistance (during quiz), or unauthorized aids is strictly prohibited.</li>
+                            <li>Participants must not tamper with, move, or destroy any clue, prop, or equipment placed by the organizers.</li>
+                            <li>Organizers' decisions in all rounds are final and binding. No appeals will be entertained after a decision is announced.</li>
+                            <li>Participants must not cause physical harm, verbal abuse, or obstruction to fellow participants or event staff.</li>
+                            <li>Any participant found cheating or violating the rules will be immediately disqualified from all rounds without appeal.</li>
+                            <li>Participants are responsible for their own personal safety. The organizers are not liable for any personal injuries sustained during the event.</li>
+                            <li>Mobile phones are permitted during the Treasure Hunt round only for navigation. Communication of clue-related information is strictly prohibited.</li>
+                            <li>The event schedule, number of qualifying spots per round, and format may change based on total participant count. All changes will be communicated before the event begins.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 7. Face Painting -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-face-painting">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎨</span>
+                        <h3>Face Painting</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹200</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>FACE PAINTING – RULES</h4>
+                        <ol>
+                            <li>A team must consist of 2 members – one painter and one model.</li>
+                            <li>Theme: Spiritual.</li>
+                            <li>Time limit: 30 minutes.</li>
+                            <li>Participants must bring their own materials.</li>
+                            <li>Judging will be based on creativity and neatness.</li>
+                            <li>Use of phones or paper references is not allowed.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 8. Ramp Walk (Bible Character) -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-ramp-walk">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">👑</span>
+                        <h3>Ramp Walk (Bible Character)</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹300</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>RAMP WALK (BIBLE CHARACTER) – RULES</h4>
+                        <ol>
+                            <li>4–5 participation per team.</li>
+                            <li>Participants must portray a Bible character.</li>
+                            <li>Proper costume and modest dressing are required.</li>
+                            <li>No mocking or inappropriate behaviour is allowed.</li>
+                            <li>Judging will be based on costume, presentation, and character portrayal.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 9. Reels Making -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-reels-making">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">🎬</span>
+                        <h3>Reels Making</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹300</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>REELS MAKING – RULES</h4>
+                        <ol>
+                            <li>The video/reel must be original and created by the participant(s).</li>
+                            <li>The duration of the video should be between 30 seconds and 2 minutes.</li>
+                            <li>Videos must be submitted in MP4 format with clear audio and video quality.</li>
+                            <li>Any mobile phone, camera, or digital device may be used for recording.</li>
+                            <li>The content must be relevant to the given theme.</li>
+                            <li>Videos containing offensive, vulgar, discriminatory, violent, or inappropriate content will be disqualified.</li>
+                            <li>Submission will be two days before the event and should be submitted in Gmail: lourdeshrineyouth@gmail.com</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+            <!-- 10. Photography -->
+            <div class="event-dropdown gg-dropdown fade-in" id="event-photography">
+                <div class="event-dropdown-header">
+                    <div class="event-header-left">
+                        <span class="event-icon">📸</span>
+                        <h3>Photography</h3>
+                    </div>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="event-dropdown-content">
+                    <div class="registration-amount">
+                        <span class="amount-label">Registration Amount:</span>
+                        <span class="amount-value">₹200</span>
+                    </div>
+                    <div class="rules-section">
+                        <h4>PHOTOGRAPHY – RULES</h4>
+                        <ol>
+                            <li>The theme will be given on the spot.</li>
+                            <li>Any number of participants may participate from a parish.</li>
+                            <li>Photographs must be taken only using a mobile phone.</li>
+                            <li>Filters, AI enhancements, and editing are strictly prohibited.</li>
+                            <li>The submitted photograph must be a raw, unedited copy.</li>
+                            <li>Any photograph found to be edited or manipulated will be disqualified.</li>
+                        </ol>
+                    </div>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecEWTsiVpcigN1wxJPbPPLNs995IeQwu1FZ13iS1O2Rd5l7A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="register-btn register-btn-gg">Register Now</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Grace Gala Contact Section -->
+        <div class="contact-section gg-contact fade-in">
+            <h2 class="contact-section-title">For More Details</h2>
+            <div class="contact-cards-inline">
+                <div class="contact-card-mini gg-contact-card">
+                    <p class="contact-role">Cultural Secretary</p>
+                    <p class="contact-name">Linda Lisancie</p>
+                    <a href="tel:+919042902223" class="contact-phone">+91 90429 02223</a>
+                </div>
+                <div class="contact-card-mini gg-contact-card">
+                    <p class="contact-role">President</p>
+                    <p class="contact-name">Kevin Dashwood</p>
+                    <a href="tel:+919790804671" class="contact-phone">+91 97908 04671</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ABOUT US PAGE ==================== -->
+    <div id="about-page" class="page">
+        <div class="page-header about-header">
+            <button class="back-btn" data-page="home-page" aria-label="Go back to home">
+                <span class="back-arrow">←</span> Back
+            </button>
+            <h1 class="section-title fade-in">About Us</h1>
+        </div>
+
+        <div class="about-container">
+            <div class="about-info-card glass fade-in">
+                <div class="diocese-info">
+                    <p class="info-line"><span class="info-label">DIOCESE:</span> MADRAS - MYLAPORE</p>
+                    <p class="info-line"><span class="info-label">VICARIATE:</span> PERAMBUR</p>
+                    <p class="info-line"><span class="info-label">PARISH PRIEST:</span> Rev. Fr. Stanislaus S, SDB</p>
+                    <p class="info-line"><span class="info-label">YOUTH DIRECTOR:</span> Rev. Fr. J. Henrick John Antony, SDB</p>
+                </div>
+            </div>
+
+            <div class="about-content glass fade-in">
+                <div class="about-logo-section">
+                    <img src="images/lsy-logo.jpg" alt="LSY Logo" class="about-logo">
+                </div>
+                <div class="about-text">
+                    <p>Lourdes Shrine Youth – Hearts on Fire, Feet on the Move. Our vibrant and spirited community, Lourdes Shrine Youth (LSY), Perambur, owes its origin to the vision and initiative of our Parish Priest, Fr. Jeffrey Gladston. Desiring to engage the English-speaking youth of the parish in a more regular, meaningful, and focused manner, he proposed the formation of a distinct platform, separate from the existing Tamil youth groups.</p>
+                    <p>In response to this pastoral vision, Fr. Sathish Paul SDB was entrusted with the responsibility of initiating this new youth movement. Accordingly, the journey of LSY began with a simple get-together on August 11, 2023, aimed at gathering and understanding the presence of English-speaking youth in the parish. To the joy of all, many young people responded enthusiastically and participated in good numbers.</p>
+                    <p>On that occasion, a Holy Mass was celebrated by Fr. KP Paul, former Assistant Parish Priest, who graciously presided over the Eucharistic celebration. During the Mass, an invitation was extended to all the youth, announcing that henceforth, every third Sunday of the month would be dedicated to LSY gatherings—a space for fellowship, animation, and spiritual growth.</p>
+                    <p>From that moment, regular meetings were held every third Sunday, gradually fostering a strong sense of belonging and community among the youth. Various activities such as pilgrimages, games, and interactive programs were organized, enabling young people to express their talents and actively participate in the life of the Church.</p>
+                    <p>Initially guided closely by elders and animators, the group steadily matured, with the youth themselves taking on greater responsibility. Over time, LSY evolved into a more independent and vibrant body, while continuing to be accompanied and supported by the Salesians and other animators.</p>
+                    <p>After a year of active engagement, in 2024, the group was officially registered under the Archdiocese of Madras-Mylapore and recognized as part of the Tamil Nadu Catholic Youth Movement (TCYM), under the guidance of the then youth director, Fr. Dominic Matthews SDB, and the overall director for Tamil and English youth, Fr. Cyril Jerome SDB.</p>
+                </div>
+            </div>
+
+            <div class="motto-section fade-in">
+                <h3 class="motto-label">Our Motto</h3>
+                <p class="motto-description">Our primary goal is to ignite passionate hearts and inspire action for a fruitful future. This vision led us to our motto:</p>
+                <div class="motto-highlight">
+                    <span class="motto-quote">"</span>
+                    <h2 class="motto-text">Hearts on Fire, Feet on the Move</h2>
+                    <span class="motto-quote">"</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MEMBERS & OFFICE BEARERS PAGE ==================== -->
+    <div id="members-page" class="page">
+        <div class="page-header members-header">
+            <button class="back-btn" data-page="home-page" aria-label="Go back to home">
+                <span class="back-arrow">←</span> Back
+            </button>
+            <h1 class="section-title fade-in">Members &amp; Office Bearers</h1>
+        </div>
+
+        <div class="members-container">
+            <div class="members-intro glass fade-in">
+                <p>The members of the LSY (Lourdes Shrine Youth) group form a vibrant and faith-driven community of young individuals committed to growing together in spirituality, service, and fellowship. Coming from diverse backgrounds, the members actively participate in prayer meetings, retreats, parish events, outreach activities, and cultural programs, contributing their unique talents and enthusiasm.</p>
+                <p>LSY members play an essential role in bringing life to the parish through their active involvement, teamwork, and leadership. Whether it is organizing events, animating liturgical celebrations, engaging in social initiatives, or supporting one another, the youth consistently demonstrate a spirit of unity, responsibility, and dedication.</p>
+                <p>Guided by their faith and the support of their spiritual leaders, LSY members strive to become Christ-centered individuals, inspiring others through their actions and commitment. Together, they continue to build a strong and active youth community that reflects the values of love, service, and growth in Christ.</p>
+            </div>
+
+            <div class="total-members-section fade-in">
+                <div class="total-members-card glass">
+                    <span class="members-count">65</span>
+                    <span class="members-label">Total Members</span>
+                </div>
+            </div>
+
+            <!-- Youth Director - Premium Card -->
+            <div class="youth-director-section fade-in">
+                <div class="youth-director-card">
+                    <div class="director-glow"></div>
+                    <h2 class="director-name">Fr. J. Henrick John Antony, SDB</h2>
+                    <p class="director-role">Youth Director – LSY</p>
+                </div>
+            </div>
+
+            <!-- Core Members -->
+            <h2 class="members-category-title fade-in">CORE MEMBERS</h2>
+            <div class="core-members-grid fade-in">
+                <div class="member-card glass">
+
+                    <h3 class="member-name">Kevin Dashwood</h3>
+                    <p class="member-role">President</p>
+                </div>
+                <div class="member-card glass">
+
+                    <h3 class="member-name">Rosanna Pinheiro</h3>
+                    <p class="member-role">Vice President</p>
+                </div>
+                <div class="member-card glass">
+
+                    <h3 class="member-name">Joeson Noel</h3>
+                    <p class="member-role">Secretary</p>
+                </div>
+                <div class="member-card glass">
+
+                    <h3 class="member-name">Laura Noel</h3>
+                    <p class="member-role">Joint Secretary</p>
+                </div>
+                <div class="member-card glass">
+
+                    <h3 class="member-name">Nithin Joseph</h3>
+                    <p class="member-role">Treasurer</p>
+                </div>
+            </div>
+
+            <!-- Secretary of Various Activities -->
+            <h2 class="members-category-title fade-in">SECRETARY OF VARIOUS ACTIVITIES</h2>
+            <div class="secretary-grid fade-in">
+                <div class="member-card glass secretary-card">
+                    <h3 class="member-name">Allan Peters</h3>
+                    <p class="member-role">Spiritual Secretary</p>
+                </div>
+                <div class="member-card glass secretary-card">
+                    <h3 class="member-name">Linda Lisancie</h3>
+                    <p class="member-role">Cultural Secretary</p>
+                </div>
+                <div class="member-card glass secretary-card">
+                    <h3 class="member-name">Nancy Anthony</h3>
+                    <p class="member-role">Social Secretary</p>
+                </div>
+                <div class="member-card glass secretary-card">
+                    <h3 class="member-name">Godwin Brisson</h3>
+                    <p class="member-role">Sports Secretary</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LOCATION PAGE ==================== -->
+    <div id="location-page" class="page">
+        <div class="page-header location-header">
+            <button class="back-btn" data-page="home-page" aria-label="Go back to home">
+                <span class="back-arrow">←</span> Back
+            </button>
+            <h1 class="section-title fade-in">Event Locations</h1>
+        </div>
+
+        <div class="location-cards-container">
+            <!-- Grace Gala Location -->
+            <div class="location-card gg-location glass fade-in">
+                <div class="location-card-header">
+                    <img src="images/grace-gala-logo.jpg" alt="Grace Gala Logo" class="location-event-logo">
+                    <h2 class="location-event-name gg-loc-title">GRACE GALA</h2>
+                </div>
+                <div class="venue-info">
+                    <h3 class="venue-label">Venue</h3>
+                    <div class="venue-address">
+                        <p>Our Lady of Lourdes Shrine</p>
+                        <p>Paper Mills Rd</p>
+                        <p>Jagannathan Colony</p>
+                        <p>Perambur</p>
+                        <p>Chennai</p>
+                        <p>Tamil Nadu 600011</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=Our+Lady+of+Lourdes+Shrine+Paper+Mills+Road+Perambur+Chennai+Tamil+Nadu+600011&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Grace Gala Venue - Our Lady of Lourdes Shrine, Perambur"></iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/r5xNi73CFEGDCRDX9" target="_blank" rel="noopener noreferrer" class="map-btn gg-map-btn">
+                    📍 Open in Google Maps
+                </a>
+            </div>
+
+            <!-- Summer Slam Location -->
+            <div class="location-card ss-location glass fade-in">
+                <div class="location-card-header">
+                    <img src="images/summer-slam-logo.jpg" alt="Summer Slam Logo" class="location-event-logo">
+                    <h2 class="location-event-name ss-loc-title">SUMMER SLAM</h2>
+                </div>
+                <div class="venue-info">
+                    <h3 class="venue-label">Venue</h3>
+                    <div class="venue-address">
+                        <p>Don Bosco Higher Secondary School</p>
+                        <p>130 Bosco Nagar</p>
+                        <p>33A Madhavaram High Road</p>
+                        <p>Ramamurthy Nagar</p>
+                        <p>Perambur</p>
+                        <p>Chennai</p>
+                        <p>Tamil Nadu 600011</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=Don+Bosco+Higher+Secondary+School+Bosco+Nagar+Madhavaram+High+Road+Perambur+Chennai+Tamil+Nadu+600011&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Summer Slam Venue - Don Bosco HSS, Perambur"></iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/F1uNv18KQGicHv1U6" target="_blank" rel="noopener noreferrer" class="map-btn ss-map-btn">
+                    📍 Open in Google Maps
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CONTACT US PAGE ==================== -->
+    <div id="contact-page" class="page">
+        <div class="page-header contact-header">
+            <button class="back-btn" data-page="home-page" aria-label="Go back to home">
+                <span class="back-arrow">←</span> Back
+            </button>
+            <h1 class="section-title fade-in">Contact Us</h1>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-main-card glass fade-in">
+                <div class="contact-logo-section">
+                    <img src="images/lsy-logo.jpg" alt="LSY Logo" class="contact-logo">
+                    <h2 class="contact-org-name">LOURDES SHRINE YOUTH (LSY)</h2>
+                </div>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div class="contact-text">
+                            <p>#17 Paper Mills Road</p>
+                            <p>Perambur</p>
+                            <p>Chennai - 600011</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div class="contact-text">
+                            <a href="tel:9790804671">9790804671</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div class="contact-text">
+                            <a href="mailto:lourdeshrineyouth@gmail.com">lourdeshrineyouth@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📸</span>
+                        <div class="contact-text">
+                            <p>@lourdeshrine_youth</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🎬</span>
+                        <div class="contact-text">
+                            <p>@LSY_Perambur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-buttons">
+                    <a href="tel:9790804671" class="contact-btn btn-call" id="btn-call">
+                        <span class="btn-icon">📞</span>
+                        Call
+                    </a>
+                    <a href="mailto:lourdeshrineyouth@gmail.com" class="contact-btn btn-email" id="btn-email">
+                        <span class="btn-icon">✉️</span>
+                        Email
+                    </a>
+                    <a href="https://www.instagram.com/lourdeshrine_youth" target="_blank" rel="noopener noreferrer" class="contact-btn btn-instagram" id="btn-instagram">
+                        <span class="btn-icon">📸</span>
+                        Instagram
+                    </a>
+                    <a href="https://www.youtube.com/@LSY_Perambur" target="_blank" rel="noopener noreferrer" class="contact-btn btn-youtube" id="btn-youtube">
+                        <span class="btn-icon">🎬</span>
+                        YouTube
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">↑</button>
+
+    <!-- Created By Footer -->
+    <div class="created-by-footer">
+        Created by – Nithin Joseph
+    </div>
+
+    <script src="script.js?v=4"></script>
+</body>
+</html>
